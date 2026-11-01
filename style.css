@@ -1,13 +1,83 @@
 img {
-    width: 300px;
+    width: 100%;
 }
 body{
     text-align: center;
-    font-family:'Fantasy';
+    padding: 1em;
     background: rgb(214, 213, 219);
     color: rgb(5, 70, 5);
+    min-height:100vh;
+    min-width:100vh;
+    background-size:cover;    
 }
 
+h{
+    font-size:15em;
+    font-family:'Handjet';
+}
 p{
     font-size: larger;
+    font-family: 'Saira';
+}
+.button{
+    display:inline;
+    background-color:rgba(21, 177, 21, 0.425);
+    color:black;
+    backdrop-filter: blur(10px);
+    text-align:center;
+    border-radius:10px;
+    padding:1em;
+    font-size:larger;
+    font-family:'Saira';
+    text-decoration:none;
+
+
+
+}
+.button:visited{
+    background-color: rgba(21, 177, 21, 0.233);
+    backdrop-filter: blur(10px);
+    text-decoration:none;
+}
+.button:hover{
+    background-color: rgba(21, 177, 21, 0.705);
+    backdrop-filter: blur(10px);
+    text-decoration:none;
+}
+.button a{
+    text-decoration:none;
+    color:rgb(5, 70, 5);
+    font-family:'Saira';
+    font-size:larger;
+    padding:1em;
+
+}
+body{
+    background-image: url("forest.png");
+    background-repeat:no-repeat;
+}
+ul{
+    list-style-type:none;
+    margin:0;
+    padding:0;
+    text-decoration:none;
+    background-color:rgba(21, 177, 21, 0.562);
+    backdrop-filter:blur(100px);
+    overflow:hidden;
+    display:flex;
+
+    
+}
+ul li a{
+    text-decoration:none;
+    padding:14px 16px;
+    display:block;
+    color:white;
+    font-family:'Handjet';
+    text-align:center;
+    font-size:larger;
+}
+ul li a:hover{
+    background-color:rgba(18, 209, 18, 0.301);
+    backdrop-filter:blur(100px);
 }
