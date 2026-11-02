@@ -9,7 +9,7 @@ Currently we are actively destroying the environment through all sorts of issues
 PS:it looks bad
 <br>
 <img width="1119" height="678" alt="{28D5A7CF-EA05-4DE5-906B-732ED684A7DB}" src="https://github.com/user-attachments/assets/6d22cd6c-56cb-42fe-93f5-043c29c77989" />
-Benefits page
+Benefits page<br>
 Rest are for you to discover!
 
 # How do i run this masterpiece?
