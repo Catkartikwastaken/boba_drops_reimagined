@@ -1,0 +1,52 @@
+body{
+    background-image: url("clouds.jpg");
+    background-repeat:no-repeat;
+    text-align: center;
+    padding: 1em;
+    background: rgb(214, 213, 219);
+    color: rgb(5, 70, 5);
+    min-height:100vh;
+    min-width:100vh;
+    background-size:cover;  
+}
+ul{
+    list-style-type:none;
+    margin:0;
+    padding:0;
+    text-decoration:none;
+    background-color:rgba(21, 177, 21, 0.562);
+    backdrop-filter:blur(100px);
+    overflow:hidden;
+    display:flex;
+
+    
+}
+ul li a{
+    text-decoration:none;
+    padding:14px 16px;
+    display:block;
+    color:white;
+    font-family:'Handjet';
+    text-align:center;
+    font-size:larger;
+}
+ul li a:hover{
+    background-color:rgba(18, 209, 18, 0.301);
+    backdrop-filter:blur(100px);
+}
+h{
+    font-size:7em;
+    font-family:'Handjet';
+}
+p{
+    font-size: larger;
+    font-family: 'Saira';
+    text-align:left;
+}
+a{
+    text-decoration:none;
+    color: rgb(5, 70, 5);
+    background-color:rgba(21, 177, 21, 0.562);
+    border-radius:1em;
+    padding:1em;
+}
