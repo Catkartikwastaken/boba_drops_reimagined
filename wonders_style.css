@@ -58,3 +58,28 @@ ul li a:hover{
     background-color:rgba(18, 209, 18, 0.301);
     backdrop-filter:blur(100px);
 }
+.front{
+    text-align:right;
+
+    
+}
+.front a{
+    text-decoration: none;
+    color:rgb(5, 70, 5);
+    font-family:"Saira";
+    background-color:rgba(21, 177, 21, 0.226) ;
+    padding:1em;
+    border-radius:1em;
+    text-align:right;
+}
+.back{
+    text-align:left;
+}
+.back a{
+    text-decoration:none;
+    color:rgb(5, 70, 5);
+    font-family:"Saira";
+    background-color: rgba(21, 177, 21, 0.226);
+    padding:1em;
+    border-radius:1em;
+}
