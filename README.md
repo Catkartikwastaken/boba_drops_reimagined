@@ -18,3 +18,6 @@ Simple! just download the code as a zip,extract the files to your destined folde
 
 # Why does this website look so bad?
 I suck at web design alright?!? please dont annoy me i know that shutup
+
+# Who's project was this?
+this project is made from rithunya's project check them either here on github or on slack!
