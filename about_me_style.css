@@ -1,10 +1,9 @@
 body{
-    background-image: url("clouds.jpg");
+    background-image: url(/images/forest2.jpg);
     background-repeat:no-repeat;
     text-align: center;
     padding: 1em;
-    background: rgb(214, 213, 219);
-    color: rgb(5, 70, 5);
+    color: rgb(179, 236, 179);
     min-height:100vh;
     min-width:100vh;
     background-size:cover;  
@@ -45,8 +44,9 @@ p{
 }
 a{
     text-decoration:none;
-    color: rgb(5, 70, 5);
-    background-color:rgba(21, 177, 21, 0.226);
+    color:rgb(255, 255, 255);
+    font-family:"Saira";
+    background-color:rgba(21, 177, 21, 0.377) ;
     border-radius:0.5em;
     padding:1em;
 }
@@ -57,9 +57,9 @@ a{
 }
 .front a{
     text-decoration: none;
-    color:rgb(5, 70, 5);
+    color:rgb(222, 255, 222);
     font-family:"Saira";
-    background-color:rgba(21, 177, 21, 0.226) ;
+    background-color:rgba(23, 236, 23, 0.171) ;
     padding:1em;
     border-radius:1em;
     text-align:right;
@@ -69,9 +69,9 @@ a{
 }
 .back a{
     text-decoration:none;
-    color:rgb(5, 70, 5);
+    color:rgb(255, 255, 255);
     font-family:"Saira";
-    background-color: rgba(21, 177, 21, 0.226);
+    background-color:rgba(21, 177, 21, 0.377) ;
     padding:1em;
     border-radius:1em;
 }

@@ -1,3 +1,8 @@
+.subtext{
+    font-size:x-small;
+    padding:0em;
+    font-family:'Handjet';
+}
 ul{
     list-style-type:none;
     margin:0;
@@ -26,8 +31,9 @@ ul li a:hover{
 body{
     text-align: center;
     padding: 1em;
-    background: rgb(214, 213, 219);
-    color: rgb(5, 70, 5);
+    color:rgb(255, 255, 255);
+    font-family:"Saira";
+    background-color:rgba(21, 177, 21, 0.377) ;
     min-height:100vh;
     min-width:100vh;
 
@@ -55,7 +61,7 @@ p{
     font-size:x-large;
 }
 body{
-    background-image: url("clouds.jpeg");
+    background-image: url(/images/forest2.jpg);
     background-repeat:no-repeat;
 }
 img{
@@ -78,9 +84,9 @@ a{
 }
 .front a{
     text-decoration: none;
-    color:rgb(5, 70, 5);
+    color:rgb(255, 255, 255);
     font-family:"Saira";
-    background-color:rgba(21, 177, 21, 0.226) ;
+    background-color:rgba(21, 177, 21, 0.377) ;
     padding:1em;
     border-radius:1em;
     text-align:right;
@@ -90,9 +96,9 @@ a{
 }
 .back a{
     text-decoration:none;
-    color:rgb(5, 70, 5);
+    color:rgb(255, 255, 255);
     font-family:"Saira";
-    background-color: rgba(21, 177, 21, 0.226);
+    background-color:rgba(21, 177, 21, 0.377);
     padding:1em;
     border-radius:1em;
 }

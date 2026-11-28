@@ -1,6 +1,10 @@
 img {
     width: 100%;
 }
+.article{
+    font-size: small;
+    color:white;
+}
 body{
     text-align: center;
     padding: 1em;
@@ -53,7 +57,7 @@ p{
 
 }
 body{
-    background-image: url("forest.png");
+    background-image: url(/images/forest.png);
     background-repeat:no-repeat;
 }
 ul{
@@ -80,4 +84,8 @@ ul li a{
 ul li a:hover{
     background-color:rgba(18, 209, 18, 0.301);
     backdrop-filter:blur(100px);
+}
+a{
+    text-decoration:none;
+    color:rgb(5, 70, 5);
 }
