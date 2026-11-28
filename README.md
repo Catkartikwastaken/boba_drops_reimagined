@@ -14,6 +14,9 @@ Rest are for you to discover!
 
 # How do i run this masterpiece?
 Simple! just download the code as a zip,extract the files to your destined folder and at last double click the index.html file and enjoy the nature 
+For images to work:
+create a folder called images and drag all the image files into it
+[github was really weird with ts]
 
 
 # Why does this website look so bad?
