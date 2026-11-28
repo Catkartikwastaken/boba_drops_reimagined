@@ -17,7 +17,7 @@ Simple! just download the code as a zip,extract the files to your destined folde
 For images to work:
 create a folder called images and drag all the image files into it
 [github was really weird with ts]
-
+.
 
 # Why does this website look so bad?
 I suck at web design alright?!? please dont annoy me i know that shutup
